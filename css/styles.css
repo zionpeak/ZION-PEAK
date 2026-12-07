@@ -917,6 +917,16 @@ a.project-card { display: block; color: inherit; }
 }
 .project-live.is-dev { color: var(--muted); background: transparent; border-color: var(--border-strong); }
 .project-live.is-dev .project-live-dot { background: transparent; box-shadow: inset 0 0 0 1.5px var(--muted); }
+.project-credit {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cream);
+  border-left: 2px solid var(--blue);
+  padding-left: 10px;
+  margin-bottom: 12px;
+}
 .project-info p { color: var(--muted); font-size: 0.95rem; margin-bottom: 16px; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
 .tag-list li {
