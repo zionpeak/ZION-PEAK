@@ -915,6 +915,8 @@ a.project-card { display: block; color: inherit; }
   background: var(--blue-light);
   box-shadow: 0 0 0 3px rgba(125, 211, 252, 0.25);
 }
+.project-live.is-dev { color: var(--muted); background: transparent; border-color: var(--border-strong); }
+.project-live.is-dev .project-live-dot { background: transparent; box-shadow: inset 0 0 0 1.5px var(--muted); }
 .project-info p { color: var(--muted); font-size: 0.95rem; margin-bottom: 16px; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 8px; }
 .tag-list li {
